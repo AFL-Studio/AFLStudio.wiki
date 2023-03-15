@@ -1,3 +1,3 @@
 
-### Category 1
-* [Document 1](https://github.com/AFL-Studio/AFLStudio/wiki/Home-Main)
+### 주요목표
+* [개요](https://github.com/AFL-Studio/AFLStudio/wiki/Home-Main)
