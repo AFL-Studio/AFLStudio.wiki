@@ -1,10 +1,5 @@
+## Git Terminal 명령어
 
-# 프롤로그
-
-## Git Terminal을 사용해서 하는 것을 권장
-
-### windows 환경에서 git 설치 여부 (cmd.exe)
-- git --version
-
-### git 환경설정
-- git config --list
+### chapter 1
+- git --version : 현재 환경에서 git 설치 여부 확인 (Win32 subsystem: cmd.exe)
+- git config --list : git 환경설정
